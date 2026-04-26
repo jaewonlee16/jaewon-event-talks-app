@@ -1,0 +1,10 @@
+# Generated output
+index.html
+
+# Node.js build-related files
+node_modules/
+build.js
+talks-data.js
+template.html
+style.css
+client-script.js
